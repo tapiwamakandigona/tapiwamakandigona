@@ -32,6 +32,17 @@ Currently based in Kwekwe, Zimbabwe. Open to remote work.
 
 ## ⭐ Featured Projects
 
+### 🚀 Open-Source AI, Distributed Pipelines & Bare-Metal Systems
+
+| Project | Stack | What It Does |
+| :--- | :--- | :--- |
+| **[subagent-toolkit](https://github.com/tapiwamakandigona/subagent-toolkit)** | Python | Minimal ~1.6k-token autonomous AI agent harness with evidence-gated templates and CI-enforced context budgets |
+| **[actions-4k-farm](https://github.com/tapiwamakandigona/actions-4k-farm)** | Python / GitHub Actions | Free parallel 4K 48fps AI video render farm (RIFE v4.6 + CPU Real-ESRGAN x4 + HEVC) across 12 matrix runners |
+| **[FontaineOS](https://github.com/tapiwamakandigona/FontaineOS)** | C++20 / Assembly | Lightweight bare-metal x86 operating system kernel built from scratch with zero standard library dependencies |
+| **[ARABA](https://github.com/tapiwamakandigona/ARABA)** | C++ | Offline-first, zero-dependency mesh network turning laptops into self-healing nodes in disaster zones |
+| **[Purity-FS](https://github.com/tapiwamakandigona/Purity-FS)** | C++20 | Dependency-free virtual filesystem and cryptographic storage engine with binary BAT serialization |
+
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -70,13 +81,13 @@ Prepaid electricity token calculator for Zimbabwe. Works out exactly how many kW
 </td>
 <td width="50%" valign="top">
 
-### 🚗 [TapRide](https://github.com/tapiwamakandigona/tapride)
+### 🚗 [TapRide](https://github.com/tapiwamakandigona/tapride-v2)
 Full-stack ride-hailing platform with real-time GPS, driver matching, in-app chat, fare estimation, and star ratings.
 
 **Stack:** React · TypeScript · Appwrite · Leaflet · Capacitor
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-→-6366f1?style=flat-square)](https://tapride.tapiwa.me/)
-[![GitHub](https://img.shields.io/badge/GitHub-→-555?style=flat-square&logo=github)](https://github.com/tapiwamakandigona/tapride)
+[![GitHub](https://img.shields.io/badge/GitHub-→-555?style=flat-square&logo=github)](https://github.com/tapiwamakandigona/tapride-v2)
 
 </td>
 </tr>
