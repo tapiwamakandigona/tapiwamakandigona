@@ -38,6 +38,7 @@ Currently based in Kwekwe, Zimbabwe. Open to remote work.
 | :--- | :--- | :--- |
 | **[subagent-toolkit](https://github.com/tapiwamakandigona/subagent-toolkit)** | Python | Minimal ~1.6k-token autonomous AI agent harness with evidence-gated templates and CI-enforced context budgets |
 | [**context-budget**](https://github.com/tapiwamakandigona/context-budget) | Zero-dependency CLI & GitHub Action that lints `CLAUDE.md` / `AGENTS.md` / `.cursorrules` for token bloat in CI | Python / GitHub Actions |
+| [**git-diff-tokens**](https://github.com/tapiwamakandigona/git-diff-tokens) | Zero-dependency CLI & GitHub Action to estimate LLM token counts & context-window % of any git diff or PR | Python / GitHub Actions |
 | **[actions-4k-farm](https://github.com/tapiwamakandigona/actions-4k-farm)** | Python / GitHub Actions | Free parallel 4K 48fps AI video render farm (RIFE v4.6 + CPU Real-ESRGAN x4 + HEVC) across 12 matrix runners |
 | **[FontaineOS](https://github.com/tapiwamakandigona/FontaineOS)** | C++20 / Assembly | Lightweight bare-metal x86 operating system kernel built from scratch with zero standard library dependencies |
 | **[ARABA](https://github.com/tapiwamakandigona/ARABA)** | C++ | Offline-first, zero-dependency mesh network turning laptops into self-healing nodes in disaster zones |
