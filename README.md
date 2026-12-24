@@ -7,7 +7,7 @@ and study Electrical and Electronics Engineering at Sri Eshwar College of Engine
 My projects range from a prepaid-electricity calculator for Zimbabwe to Android
 games and small tools for AI-assisted development.
 
-[Portfolio](https://tapiwa.me) · [LinkedIn](https://www.linkedin.com/in/tapiwa-makandigona-2562473a0/) · [All public repositories](https://github.com/tapiwamakandigona?tab=repositories)
+[Portfolio](https://tapiwa.me) · [LinkedIn](https://www.linkedin.com/in/tapiwa-makandigona/) · [All public repositories](https://github.com/tapiwamakandigona?tab=repositories)
 
 ## Start here
 
@@ -37,4 +37,4 @@ this profile does not advertise a live payment service.
 
 For project details, setup instructions and limitations, start with the linked
 repositories. For collaboration, find me through my [portfolio](https://tapiwa.me)
-or [LinkedIn](https://www.linkedin.com/in/tapiwa-makandigona-2562473a0/).
+or [LinkedIn](https://www.linkedin.com/in/tapiwa-makandigona/).
